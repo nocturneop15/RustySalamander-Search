@@ -1,6 +1,10 @@
 # Search plugin: changelog
 
-The plugin's own versions, apart from the program's. Releases are tagged `search-v<version>` in the RustySalamander repository.
+The plugin's own versions, apart from the program's. Releases are tagged `search-v<version>` in this repository, RustySalamander-Search (before 0.5.8-alpha, in the RustySalamander repository).
+
+## 0.5.8-alpha (2026-12-16)
+
+- **Released from its own repository:** the plugin now lives in [RustySalamander-Search](https://github.com/nocturneop15/RustySalamander-Search), and its updates come from there; this release is the bridge that moves an installed copy over. Nothing else changed.
 
 ## 0.5.7-alpha (2026-12-15)
 

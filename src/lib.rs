@@ -99,7 +99,7 @@ export_plugin!(Search);
 impl Plugin for Search {
     const ID: &'static str = "search";
     const VERSION: &'static str = env!("CARGO_PKG_VERSION");
-    const UPDATES: Updates = Updates { repo: "nocturneop15/RustySalamander", tag: "search-v", changelog: "plugins/search/CHANGELOG.md" };
+    const UPDATES: Updates = Updates { repo: "nocturneop15/RustySalamander-Search", tag: "search-v", changelog: "CHANGELOG.md" };
     const NAME: &'static str = n_("Search");
     const DESCRIPTION: &'static str = n_("Finds files and folders by name (wildcards or regular expressions) and by the text inside files. Start with Plugins → Find files…");
 

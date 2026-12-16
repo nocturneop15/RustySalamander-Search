@@ -268,7 +268,7 @@ source = "git+https://github.com/nocturneop15/RustySalamander?tag=v0.9.23-beta#0
 
 [[package]]
 name = "sal-plugin-search"
-version = "0.5.7-alpha"
+version = "0.5.8-alpha"
 dependencies = [
  "regex",
  "sal-core",
