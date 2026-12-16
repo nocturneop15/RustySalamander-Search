@@ -1,0 +1,7 @@
+# How RustySalamander lists this plugin when the repository is added in
+# Settings → Plugins → Add repository… (see RustySalamander's docs/PLUGINS.md)
+id = "search"
+tag = "search-v"
+changelog = "CHANGELOG.md"
+name = { en = "Search", cs = "Hledání" }
+description = { en = "Finds files and folders by name (wildcards or regular expressions) and by the text inside files.", cs = "Hledá soubory a složky podle názvu (masky nebo regulární výrazy) a podle textu v souborech." }
